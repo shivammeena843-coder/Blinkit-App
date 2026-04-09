@@ -1,1183 +1,1046 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Blinkit App</title>
-    <link rel="stylesheet" href="style.css" />
-    <link rel="stylesheet" href="media.css" />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
-    />
-  </head>
-  <body>
-    <header>
-      <div class="headerLeft">
-        <div class="logo">
-          <a href="#">
-            <svg
-              width="134"
-              height="30"
-              viewBox="0 0 114 30"
-              fill="none"
-              xmlns="http://www.w3.org/2000/svg"
-            >
-              <path
-                d="M 14.3342 7.186 C 16.2619 7.186 17.9832 7.66644 19.4978 8.62732 C 21.0262 9.57447 22.2242 10.9197 23.0917 12.663 C 23.9316 14.3377 24.3516 16.3075 24.3516 18.5724C 24.3516 20.7687 23.9316 22.7316 23.0917 24.4612 C 22.2517 26.1908 21.0675 27.5429 19.5391 28.5175 C 17.9969 29.5058 16.2619 30 14.3342 30 C 12.9297 30 11.6078 29.7117 10.3685 29.1352 C 9.12927 28.5587 8.06901 27.7488 7.18775 26.7056 V 29.4852 H 0 V 0 H 7.18775 V 10.4598 C 8.06901 9.41661 9.12927 8.61359 10.3685 8.05079 C 11.6078 7.47426 12.9297 7.186 14.3342 7.186 Z M 12.1861 24.0494 C 13.2051 24.0494 14.1139 23.8161 14.9125 23.3493 C 15.7112 22.8826 16.3377 22.2306 16.7921 21.3933 C 17.2465 20.5697 17.4737 19.6294 17.4737 18.5724 C 17.4737 17.5429 17.2465 16.6095 16.7921 15.7721 C 16.3377 14.9348 15.7112 14.2828 14.9125 13.8161 C 14.1139 13.3493 13.2051 13.116 12.1861 13.116 C 11.2223 13.116 10.3617 13.3493 9.60432 13.8161 C 8.84699 14.269 8.2549 14.9073 7.82804 15.731 C 7.40118 16.5683 7.18775 17.5154 7.18775 18.5724 C 7.18775 19.6294 7.40118 20.5765 7.82804 21.4139 C 8.2549 22.2375 8.84699 22.8826 9.60432 23.3493 C 10.3617 23.8161 11.2223 24.0494 12.1861 24.0494 Z"
-                fill="rgb(248, 203, 70)"
-              />
-              <path
-                d="M25.3356 29.4852V0H32.5233v29.4852H25.3356Z"
-                fill="#F8CB46"
-              ></path>
-              <path
-                d="M34.5607 29.4852V7.68016H41.7071V29.4852H34.5607Z"
-                fill="#F8CB46"
-              ></path>
-              <path
-                d="M57.2319 7.186C58.7603 7.186 60.1372 7.5429 61.3627 8.25669C62.5882 8.95676 63.5521 9.94509 64.2544 11.2217C64.9291 12.512 65.2664 13.9739 65.2664 15.6074V29.4852H58.4092V17.2135C58.4092 16.4173 58.2508 15.7104 57.9341 15.0927C57.6312 14.4612 57.1974 13.9739 56.6329 13.6307C56.0821 13.2876 55.4349 13.116 54.6914 13.116C53.9891 13.116 53.3419 13.2876 52.7498 13.6307C52.1577 13.9602 51.6965 14.4132 51.366 14.9897C51.0218 15.5388 50.8496 16.1839 50.8496 16.9252L50.8083 29.4852H43.6619V7.68016H50.8083V10.1716C51.483 9.23816 52.3849 8.51064 53.5141 7.98902C54.6432 7.45367 55.8824 7.186 57.2319 7.186Z"
-                fill="#F8CB46"
-              ></path>
-              <path
-                d="M81.0597 17.2135L89.1769 29.4852H81.0597L76.3091 21.7639L74.1198 24.2965V29.4852H66.932V0H74.1198V16.2869L81.0184 7.68016H89.1356L81.0597 17.2135Z"
-                fill="#F8CB46"
-              ></path>
-              <path
-                d="M34.5569 0.00232667H41.7267V5.59207H34.5569V0.00232667Z"
-                fill="#F8CB46"
-              ></path>
-              <path
-                d="M90.3176 29.4198V7.61479H97.464V29.4198H90.3176Z"
-                fill="#54B226"
-              ></path>
-              <path
-                d="M112.575 23.2634L114 27.855C113.353 28.4727 112.534 28.9737 111.542 29.3581C110.564 29.7424 109.607 29.9346 108.671 29.9346C107.322 29.9346 106.117 29.6395 105.057 29.0492C103.996 28.4452 103.17 27.6079 102.578 26.5372C101.986 25.494 101.69 24.2929 101.69 22.9339V13.3183H98.819V7.61479H101.69V0.00241089H108.547V7.61479H113.071V13.3183H108.547V22.3162C108.547 22.8859 109.105 23.3251C109.477 23.7644 109.952 23.984 110.53 23.984C110.943 23.984 111.329 23.9223 111.687 23.7987C112.045 23.6752 112.341 23.4967 112.575 23.2634Z"
-                fill="#54B226"
-              ></path>
-              <path
-                d="M90.2609 0.00241089H97.4307V5.59215H90.2609V0.00241089Z"
-                fill="#54B226"
-              ></path>
-            </svg>
-          </a>
-        </div>
-        <div class="headerAddress">
-          <h3>Delivery in 8 minutes</h3>
-          <p>72FM+C7G, Ratanada, Jodhpur,India</p>
-        </div>
-      </div>
-      <form class="searchBox">
-        <button><i class="fa-solid fa-magnifying-glass"></i></button>
-        <input type="text" />
-      </form>
-      <div class="headerBtn">
-        <button>Login</button>
-        <button><i class="fa-solid fa-cart-shopping"></i> My Cart</button>
-      </div>
-    </header>
-    <!-- Hero Section -->
-    <section class="bannerSection">
-      <img src="http://127.0.0.1:5500/baner.webp" alt="" />
-    </section>
 
-    <!-- Order Banner Section -->
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blinkit App</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="media.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+</head>
 
-    <section class="orderBanner">
-      <div class="orderBannerItems">
-        <img
-          src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=720/layout-engine/2023-07/pharmacy-WEB.jpg"
-          alt=""
-        />
+<body>
+  <header>
+    <div class="headerLeft">
+      <div class="logo">
+        <a href="#">
+          <svg width="134" height="30" viewBox="0 0 114 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M 14.3342 7.186 C 16.2619 7.186 17.9832 7.66644 19.4978 8.62732 C 21.0262 9.57447 22.2242 10.9197 23.0917 12.663 C 23.9316 14.3377 24.3516 16.3075 24.3516 18.5724C 24.3516 20.7687 23.9316 22.7316 23.0917 24.4612 C 22.2517 26.1908 21.0675 27.5429 19.5391 28.5175 C 17.9969 29.5058 16.2619 30 14.3342 30 C 12.9297 30 11.6078 29.7117 10.3685 29.1352 C 9.12927 28.5587 8.06901 27.7488 7.18775 26.7056 V 29.4852 H 0 V 0 H 7.18775 V 10.4598 C 8.06901 9.41661 9.12927 8.61359 10.3685 8.05079 C 11.6078 7.47426 12.9297 7.186 14.3342 7.186 Z M 12.1861 24.0494 C 13.2051 24.0494 14.1139 23.8161 14.9125 23.3493 C 15.7112 22.8826 16.3377 22.2306 16.7921 21.3933 C 17.2465 20.5697 17.4737 19.6294 17.4737 18.5724 C 17.4737 17.5429 17.2465 16.6095 16.7921 15.7721 C 16.3377 14.9348 15.7112 14.2828 14.9125 13.8161 C 14.1139 13.3493 13.2051 13.116 12.1861 13.116 C 11.2223 13.116 10.3617 13.3493 9.60432 13.8161 C 8.84699 14.269 8.2549 14.9073 7.82804 15.731 C 7.40118 16.5683 7.18775 17.5154 7.18775 18.5724 C 7.18775 19.6294 7.40118 20.5765 7.82804 21.4139 C 8.2549 22.2375 8.84699 22.8826 9.60432 23.3493 C 10.3617 23.8161 11.2223 24.0494 12.1861 24.0494 Z"
+              fill="rgb(248, 203, 70)" />
+            <path d="M25.3356 29.4852V0H32.5233v29.4852H25.3356Z" fill="#F8CB46"></path>
+            <path d="M34.5607 29.4852V7.68016H41.7071V29.4852H34.5607Z" fill="#F8CB46"></path>
+            <path
+              d="M57.2319 7.186C58.7603 7.186 60.1372 7.5429 61.3627 8.25669C62.5882 8.95676 63.5521 9.94509 64.2544 11.2217C64.9291 12.512 65.2664 13.9739 65.2664 15.6074V29.4852H58.4092V17.2135C58.4092 16.4173 58.2508 15.7104 57.9341 15.0927C57.6312 14.4612 57.1974 13.9739 56.6329 13.6307C56.0821 13.2876 55.4349 13.116 54.6914 13.116C53.9891 13.116 53.3419 13.2876 52.7498 13.6307C52.1577 13.9602 51.6965 14.4132 51.366 14.9897C51.0218 15.5388 50.8496 16.1839 50.8496 16.9252L50.8083 29.4852H43.6619V7.68016H50.8083V10.1716C51.483 9.23816 52.3849 8.51064 53.5141 7.98902C54.6432 7.45367 55.8824 7.186 57.2319 7.186Z"
+              fill="#F8CB46"></path>
+            <path
+              d="M81.0597 17.2135L89.1769 29.4852H81.0597L76.3091 21.7639L74.1198 24.2965V29.4852H66.932V0H74.1198V16.2869L81.0184 7.68016H89.1356L81.0597 17.2135Z"
+              fill="#F8CB46"></path>
+            <path d="M34.5569 0.00232667H41.7267V5.59207H34.5569V0.00232667Z" fill="#F8CB46"></path>
+            <path d="M90.3176 29.4198V7.61479H97.464V29.4198H90.3176Z" fill="#54B226"></path>
+            <path
+              d="M112.575 23.2634L114 27.855C113.353 28.4727 112.534 28.9737 111.542 29.3581C110.564 29.7424 109.607 29.9346 108.671 29.9346C107.322 29.9346 106.117 29.6395 105.057 29.0492C103.996 28.4452 103.17 27.6079 102.578 26.5372C101.986 25.494 101.69 24.2929 101.69 22.9339V13.3183H98.819V7.61479H101.69V0.00241089H108.547V7.61479H113.071V13.3183H108.547V22.3162C108.547 22.8859 109.105 23.3251C109.477 23.7644 109.952 23.984 110.53 23.984C110.943 23.984 111.329 23.9223 111.687 23.7987C112.045 23.6752 112.341 23.4967 112.575 23.2634Z"
+              fill="#54B226"></path>
+            <path d="M90.2609 0.00241089H97.4307V5.59215H90.2609V0.00241089Z" fill="#54B226"></path>
+          </svg>
+        </a>
       </div>
-      <div class="orderBannerItems">
-        <img
-          src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=720/layout-engine/2026-01/pet_crystal_WEB-1.png"
-          alt=""
-        />
+      <div class="headerAddress">
+        <h3>Delivery in 8 minutes</h3>
+        <p>72FM+C7G, Ratanada, Jodhpur,India</p>
       </div>
-      <div class="orderBannerItems">
-        <img
-          src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=720/layout-engine/2026-01/baby_crystal_WEB-1.png"
-          alt=""
-        />
-      </div>
-    </section>
+    </div>
+    <form class="searchBox" onsubmit="return false;">
+      <button type="submit"><i class="fa-solid fa-magnifying-glass"></i></button>
+      <input type="text" placeholder="Search for products..." />
+    </form>
+    <div class="headerBtn">
+      <button onclick="window.location.href='login.html'">Login</button>
+      <button onclick="window.location.href='cart.html'">
+    <i class="fa-solid fa-cart-shopping"></i>
+    <span>My Cart</span>
+</button>
+    </div>
+  </header>
+  <!-- Hero Section -->
+  <section class="bannerSection">
+    <img src="http://127.0.0.1:5500/baner.webp" alt="" />
+  </section>
 
-    <!-- Catagery Section -->
+  <!-- Order Banner Section -->
 
-    <section class="catagorySection">
-      <div class="catagoryItems">
-        <img
-          src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=225/layout-engine/2022-12/paan-corner_web.png"
-          alt=""
-        />
-      </div>
-      <div class="catagoryItems">
-        <img
-          src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=225/layout-engine/2022-11/Slice-2_10.png"
-          alt=""
-        />
-      </div>
-      <div class="catagoryItems">
-        <img
-          src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-3_9.png"
-          alt=""
-        />
-      </div>
-      <div class="catagoryItems">
-        <img
-          src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-4_9.png"
-          alt=""
-        />
-      </div>
-      <div class="catagoryItems">
-        <img
-          src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-5_4.png"
-          alt=""
-        />
-      </div>
-      <div class="catagoryItems">
-        <img
-          src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-6_5.png"
-          alt=""
-        />
-      </div>
-      <div class="catagoryItems">
-        <img
-          src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-7_3.png"
-          alt=""
-        />
-      </div>
-      <div class="catagoryItems">
-        <img
-          src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-8_4.png"
-          alt=""
-        />
-      </div>
-      <div class="catagoryItems">
-        <img
-          src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2025-11/Slice-7-1_0.png"
-          alt=""
-        />
-      </div>
-      <div class="catagoryItems">
-        <img
-          src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-10.png"
-          alt=""
-        />
-      </div>
-      <div class="catagoryItems">
-        <img
-          src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-11.png"
-          alt=""
-        />
-      </div>
-      <div class="catagoryItems">
-        <img
-          src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-12.png"
-          alt=""
-        />
-      </div>
-      <div class="catagoryItems">
-        <img
-          src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-13.png"
-          alt=""
-        />
-      </div>
-      <div class="catagoryItems">
-        <img
-          src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-14.png"
-          alt=""
-        />
-      </div>
-      <div class="catagoryItems">
-        <img
-          src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-15.png"
-          alt=""
-        />
-      </div>
-      <div class="catagoryItems">
-        <img
-          src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-16.png"
-          alt=""
-        />
-      </div>
-      <div class="catagoryItems">
-        <img
-          src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-17.png"
-          alt=""
-        />
-      </div>
-      <div class="catagoryItems">
-        <img
-          src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-18.png"
-          alt=""
-        />
-      </div>
-      <div class="catagoryItems">
-        <img
-          src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-19.png"
-          alt=""
-        />
-      </div>
-      <div class="catagoryItems">
-        <img
-          src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-20.png"
-          alt=""
-        />
-      </div>
-    </section>
+  <section class="orderBanner">
+    <div class="orderBannerItems">
+      <img
+        src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=720/layout-engine/2023-07/pharmacy-WEB.jpg"
+        alt="" />
+    </div>
+    <div class="orderBannerItems">
+      <img
+        src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=720/layout-engine/2026-01/pet_crystal_WEB-1.png"
+        alt="" />
+    </div>
+    <div class="orderBannerItems">
+      <img
+        src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=720/layout-engine/2026-01/baby_crystal_WEB-1.png"
+        alt="" />
+    </div>
+  </section>
 
-    <!-- Product section -->
+  <!-- Catagery Section -->
 
-    <section class="productSection">
-      <div class="headingRow">
-        <h2>Dairy, Bread & Eggs</h2>
-        <a>see all</a>
-      </div>
-      <div class="productRow">
-        <div class="productItems">
-          <div class="productImg">
-            <img
-              width="70%"
-              src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/3af56c86-9a93-4d0c-a8d5-cf38493e4120.png"
-              alt=""
-            />
-            <p><img src="time.png" width="15" /> 8 min</p>
-          </div>
-          <div class="productContent">
-            <h3>Amul Masti Pouch Curd</h3>
-            <p>390 ml</p>
-            <div class="btn-price-outer">
-              <b>₹35</b>
-              <button>Add</button>
-            </div>
-          </div>
-        </div>
-        <div class="productItems">
-          <div class="productImg">
-            <img
-              width="70%"
-              src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/628c97e0-5ed4-425d-a667-1d3bfa6f0bde.png"
-              alt=""
-            />
-            <p><img src="time.png" width="15" /> 8 min</p>
-          </div>
-          <div class="productContent">
-            <h3>Amul Gold Full Cream Milk</h3>
-            <p>500 ml</p>
-            <div class="btn-price-outer">
-              <b>₹34</b>
-              <button>Add</button>
-            </div>
-          </div>
-        </div>
-        <div class="productItems">
-          <div class="productImg">
-            <img
-              width="70%"
-              src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/5afc8613-cb96-4916-885c-a64dd13666c9.png"
-              alt=""
-            />
-            <p><img src="time.png" width="15" /> 8 min</p>
-          </div>
-          <div class="productContent">
-            <h3>Amul Taaza Chai Mazza Toned Milk</h3>
-            <p>500 ml</p>
-            <div class="btn-price-outer">
-              <b>₹28</b>
-              <button>Add</button>
-            </div>
-          </div>
-        </div>
-        <div class="productItems">
-          <div class="productImg">
-            <img
-              width="70%"
-              src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/7a6e6dde-070f-4228-8c0b-401e43882028.png"
-              alt=""
-            />
-            <p><img src="time.png" width="15" /> 8 min</p>
-          </div>
-          <div class="productContent">
-            <h3>Top N Town White Bread</h3>
-            <p>300 g</p>
-            <div class="btn-price-outer">
-              <b>₹35</b>
-              <button>Add</button>
-            </div>
-          </div>
-        </div>
-        <div class="productItems">
-          <div class="productImg">
-            <img
-              width="70%"
-              src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/3933e848-53ec-46ad-a2ae-946d30a50797.png"
-              alt=""
-            />
-            <p><img src="time.png" width="15" /> 8 min</p>
-          </div>
-          <div class="productContent">
-            <h3>Amul Chai Mazza Toned Toned Milk</h3>
-            <p>1 ltr</p>
-            <div class="btn-price-outer">
-              <b>₹55</b>
-              <button>Add</button>
-            </div>
-          </div>
-        </div>
-        <div class="productItems">
-          <div class="productImg">
-            <img
-              width="70%"
-              src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/e7023096-622d-4e2e-9c2c-a7689262c36f.png"
-              alt=""
-            />
-            <p><img src="time.png" width="15" /> 8 min</p>
-          </div>
-          <div class="productContent">
-            <h3>Amul Masti Pouch Curd</h3>
-            <p>1 Kg</p>
-            <div class="btn-price-outer">
-              <b>₹77</b>
-              <button>Add</button>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+  <section class="catagorySection">
+    <div class="catagoryItems">
+      <img
+        src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=225/layout-engine/2022-12/paan-corner_web.png"
+        alt="" />
+    </div>
+    <div class="catagoryItems">
+      <img
+        src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=225/layout-engine/2022-11/Slice-2_10.png"
+        alt="" />
+    </div>
+    <div class="catagoryItems">
+      <img
+        src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-3_9.png"
+        alt="" />
+    </div>
+    <div class="catagoryItems">
+      <img
+        src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-4_9.png"
+        alt="" />
+    </div>
+    <div class="catagoryItems">
+      <img
+        src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-5_4.png"
+        alt="" />
+    </div>
+    <div class="catagoryItems">
+      <img
+        src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-6_5.png"
+        alt="" />
+    </div>
+    <div class="catagoryItems">
+      <img
+        src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-7_3.png"
+        alt="" />
+    </div>
+    <div class="catagoryItems">
+      <img
+        src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-8_4.png"
+        alt="" />
+    </div>
+    <div class="catagoryItems">
+      <img
+        src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2025-11/Slice-7-1_0.png"
+        alt="" />
+    </div>
+    <div class="catagoryItems">
+      <img
+        src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-10.png"
+        alt="" />
+    </div>
+    <div class="catagoryItems">
+      <img
+        src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-11.png"
+        alt="" />
+    </div>
+    <div class="catagoryItems">
+      <img
+        src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-12.png"
+        alt="" />
+    </div>
+    <div class="catagoryItems">
+      <img
+        src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-13.png"
+        alt="" />
+    </div>
+    <div class="catagoryItems">
+      <img
+        src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-14.png"
+        alt="" />
+    </div>
+    <div class="catagoryItems">
+      <img
+        src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-15.png"
+        alt="" />
+    </div>
+    <div class="catagoryItems">
+      <img
+        src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-16.png"
+        alt="" />
+    </div>
+    <div class="catagoryItems">
+      <img
+        src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-17.png"
+        alt="" />
+    </div>
+    <div class="catagoryItems">
+      <img
+        src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-18.png"
+        alt="" />
+    </div>
+    <div class="catagoryItems">
+      <img
+        src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-19.png"
+        alt="" />
+    </div>
+    <div class="catagoryItems">
+      <img
+        src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-20.png"
+        alt="" />
+    </div>
+  </section>
 
-    <!-- Rolling paper & Tabako -->
+  <!-- Product section -->
 
-    <section class="productSection">
-      <div class="headingRow">
-        <h2>Rolling paper & tobacco</h2>
-        <a>see all</a>
-      </div>
-      <div class="productRow">
-        <div class="productItems">
-          <div class="productImg">
-            <img
-              width="70%"
-              src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/0f8ebd88-7b67-4542-bda1-87f8182d767d.png"
-              alt=""
-            />
-            <p><img src="time.png" width="15" /> 8 min</p>
-          </div>
-          <div class="productContent">
-            <h3>
-              Ultimate Rolling Paper with Filter Tips & Crushing Tray (King
-              Size, Unbleached) - Mozo
-            </h3>
-            <p>32 psc</p>
-            <div class="btn-price-outer">
-              <b>₹90</b>
-              <button>Add</button>
-            </div>
-          </div>
+  <section class="productSection">
+    <div class="headingRow">
+      <h2>Dairy, Bread & Eggs</h2>
+      <a>see all</a>
+    </div>
+    <div class="productRow">
+      <div class="productItems">
+        <div class="productImg">
+          <img width="70%"
+            src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/3af56c86-9a93-4d0c-a8d5-cf38493e4120.png"
+            alt="" />
+          <p><img src="time.png" width="15" /> 8 min</p>
         </div>
-        <div class="productItems">
-          <div class="productImg">
-            <img
-              width="70%"
-              src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/8d385b40-e78b-434a-962d-50ba667891bf.png"
-              alt=""
-            />
-            <p><img src="time.png" width="15" /> 8 min</p>
-          </div>
-          <div class="productContent">
-            <h3>Thins Pre-Rolled Rolling Paper - LIT</h3>
-            <p>1 pack</p>
-            <div class="btn-price-outer">
-              <b>₹25</b>
-              <button>Add</button>
-            </div>
-          </div>
-        </div>
-        <div class="productItems">
-          <div class="productImg">
-            <img
-              width="70%"
-              src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/2a6eb6af-8143-4195-a788-c350255a8e1e.png"
-              alt=""
-            />
-            <p><img src="time.png" width="15" /> 8 min</p>
-          </div>
-          <div class="productContent">
-            <h3>
-              Ultimate Rolling Paper with Filter Tips & Crushing Tray (King
-              Size, Bleached) - Mozo
-            </h3>
-            <p>32 pcs</p>
-            <div class="btn-price-outer">
-              <b>₹80</b>
-              <button>Add</button>
-            </div>
-          </div>
-        </div>
-        <div class="productItems">
-          <div class="productImg">
-            <img
-              width="70%"
-              src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/rc-upload-1770637399754-340.png"
-              alt=""
-            />
-            <p><img src="time.png" width="15" /> 8 min</p>
-          </div>
-          <div class="productContent">
-            <h3>Perfect Rolling Paper (Pink) - Bongchie</h3>
-            <p>3 pack</p>
-            <div class="btn-price-outer">
-              <b>₹45</b>
-              <button>Add</button>
-            </div>
-          </div>
-        </div>
-        <div class="productItems">
-          <div class="productImg">
-            <img
-              width="70%"
-              src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/a49df561-69d5-46bd-8474-ab472e81197b.png"
-              alt=""
-            />
-            <p><img src="time.png" width="15" /> 8 min</p>
-          </div>
-          <div class="productContent">
-            <h3>Thins Pre Rolled Cones - LIT</h3>
-            <p>3 x 6 pcs</p>
-            <div class="btn-price-outer">
-              <b>₹55</b>
-              <button>Add</button>
-            </div>
-          </div>
-        </div>
-        <div class="productItems">
-          <div class="productImg">
-            <img
-              width="70%"
-              src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/0745b9a9-750b-429d-8f52-ad4fbf3d2341.png"
-              alt=""
-            />
-            <p><img src="time.png" width="15" /> 8 min</p>
-          </div>
-          <div class="productContent">
-            <h3>White Rolling Paper Cones - Stash Pro</h3>
-            <p>6 pcs</p>
-            <div class="btn-price-outer">
-              <b>₹90</b>
-              <button>Add</button>
-            </div>
+        <div class="productContent">
+          <h3>Amul Masti Pouch Curd</h3>
+          <p>390 ml</p>
+          <div class="btn-price-outer">
+            <b>₹35</b>
+            <button>Add</button>
           </div>
         </div>
       </div>
-    </section>
+      <div class="productItems">
+        <div class="productImg">
+          <img width="70%"
+            src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/628c97e0-5ed4-425d-a667-1d3bfa6f0bde.png"
+            alt="" />
+          <p><img src="time.png" width="15" /> 8 min</p>
+        </div>
+        <div class="productContent">
+          <h3>Amul Gold Full Cream Milk</h3>
+          <p>500 ml</p>
+          <div class="btn-price-outer">
+            <b>₹34</b>
+            <button>Add</button>
+          </div>
+        </div>
+      </div>
+      <div class="productItems">
+        <div class="productImg">
+          <img width="70%"
+            src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/5afc8613-cb96-4916-885c-a64dd13666c9.png"
+            alt="" />
+          <p><img src="time.png" width="15" /> 8 min</p>
+        </div>
+        <div class="productContent">
+          <h3>Amul Taaza Chai Mazza Toned Milk</h3>
+          <p>500 ml</p>
+          <div class="btn-price-outer">
+            <b>₹28</b>
+            <button>Add</button>
+          </div>
+        </div>
+      </div>
+      <div class="productItems">
+        <div class="productImg">
+          <img width="70%"
+            src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/7a6e6dde-070f-4228-8c0b-401e43882028.png"
+            alt="" />
+          <p><img src="time.png" width="15" /> 8 min</p>
+        </div>
+        <div class="productContent">
+          <h3>Top N Town White Bread</h3>
+          <p>300 g</p>
+          <div class="btn-price-outer">
+            <b>₹35</b>
+            <button>Add</button>
+          </div>
+        </div>
+      </div>
+      <div class="productItems">
+        <div class="productImg">
+          <img width="70%"
+            src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/3933e848-53ec-46ad-a2ae-946d30a50797.png"
+            alt="" />
+          <p><img src="time.png" width="15" /> 8 min</p>
+        </div>
+        <div class="productContent">
+          <h3>Amul Chai Mazza Toned Toned Milk</h3>
+          <p>1 ltr</p>
+          <div class="btn-price-outer">
+            <b>₹55</b>
+            <button>Add</button>
+          </div>
+        </div>
+      </div>
+      <div class="productItems">
+        <div class="productImg">
+          <img width="70%"
+            src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/e7023096-622d-4e2e-9c2c-a7689262c36f.png"
+            alt="" />
+          <p><img src="time.png" width="15" /> 8 min</p>
+        </div>
+        <div class="productContent">
+          <h3>Amul Masti Pouch Curd</h3>
+          <p>1 Kg</p>
+          <div class="btn-price-outer">
+            <b>₹77</b>
+            <button>Add</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-    <!-- Snacks & Munchies -->
+  <!-- Rolling paper & Tabako -->
 
-    <section class="productSection">
-      <div class="headingRow">
-        <h2>Snacks & Munchies</h2>
-        <a>see all</a>
-      </div>
-      <div class="productRow">
-        <div class="productItems">
-          <div class="productImg">
-            <img
-              width="70%"
-              src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/e6154435-bbb6-45bb-963d-728dbef78b74.png"
-              alt=""
-            />
-            <p><img src="time.png" width="15" /> 8 min</p>
-          </div>
-          <div class="productContent">
-            <h3>Moi Soi White Rice Paper (22cm)</h3>
-            <p>100 g</p>
-            <div class="btn-price-outer">
-              <b>₹109</b>
-              <button>Add</button>
-            </div>
-          </div>
+  <section class="productSection">
+    <div class="headingRow">
+      <h2>Rolling paper & tobacco</h2>
+      <a>see all</a>
+    </div>
+    <div class="productRow">
+      <div class="productItems">
+        <div class="productImg">
+          <img width="70%"
+            src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/0f8ebd88-7b67-4542-bda1-87f8182d767d.png"
+            alt="" />
+          <p><img src="time.png" width="15" /> 8 min</p>
         </div>
-        <div class="productItems">
-          <div class="productImg">
-            <img
-              width="70%"
-              src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/2a55bb8b-bf09-454b-9233-cc00404c6a5c.png"
-              alt=""
-            />
-            <p><img src="time.png" width="15" /> 8 min</p>
-          </div>
-          <div class="productContent">
-            <h3>Beanly Choco Hazelnut Spread with Breadsticks</h3>
-            <p>52 g</p>
-            <div class="btn-price-outer">
-              <b>₹113</b>
-              <button>Add</button>
-            </div>
-          </div>
-        </div>
-        <div class="productItems">
-          <div class="productImg">
-            <img
-              width="70%"
-              src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/3eae3870-eb2a-43eb-ad30-967d17f7d691.png"
-              alt=""
-            />
-            <p><img src="time.png" width="15" /> 8 min</p>
-          </div>
-          <div class="productContent">
-            <h3>
-              Protein Chef Baked Coated Peanuts (Masala Roasted Healthy Snacks)
-            </h3>
-            <p>50 g</p>
-            <div class="btn-price-outer">
-              <b>₹90</b>
-              <button>Add</button>
-            </div>
-          </div>
-        </div>
-        <div class="productItems">
-          <div class="productImg">
-            <img
-              width="70%"
-              src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/rc-upload-1771780767527-1900.png"
-              alt=""
-            />
-            <p><img src="time.png" width="15" /> 8 min</p>
-          </div>
-          <div class="productContent">
-            <h3>Beanly Dark Chocolate Spread with Breadsticks</h3>
-            <p>52 g</p>
-            <div class="btn-price-outer">
-              <b>₹123</b>
-              <button>Add</button>
-            </div>
-          </div>
-        </div>
-        <div class="productItems">
-          <div class="productImg">
-            <img
-              width="70%"
-              src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/rc-upload-1773048060308-1090.png"
-              alt=""
-            />
-            <p><img src="time.png" width="15" /> 8 min</p>
-          </div>
-          <div class="productContent">
-            <h3>Kettle Studio Sweet Chilli With Lime & Basil Potato Chips</h3>
-            <p>60 g</p>
-            <div class="btn-price-outer">
-              <b>₹49</b>
-              <button>Add</button>
-            </div>
-          </div>
-        </div>
-        <div class="productItems">
-          <div class="productImg">
-            <img
-              width="70%"
-              src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/rc-upload-1771214347138-2213.png"
-              alt=""
-            />
-            <p><img src="time.png" width="15" /> 8 min</p>
-          </div>
-          <div class="productContent">
-            <h3>Protein Chef 10g Protein Roasted Soya Mixture Namkeen</h3>
-            <p>40 g</p>
-            <div class="btn-price-outer">
-              <b>₹90</b>
-              <button>Add</button>
-            </div>
+        <div class="productContent">
+          <h3>
+            Ultimate Rolling Paper with Filter Tips & Crushing Tray (King
+            Size, Unbleached) - Mozo
+          </h3>
+          <p>32 psc</p>
+          <div class="btn-price-outer">
+            <b>₹90</b>
+            <button>Add</button>
           </div>
         </div>
       </div>
-    </section>
+      <div class="productItems">
+        <div class="productImg">
+          <img width="70%"
+            src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/8d385b40-e78b-434a-962d-50ba667891bf.png"
+            alt="" />
+          <p><img src="time.png" width="15" /> 8 min</p>
+        </div>
+        <div class="productContent">
+          <h3>Thins Pre-Rolled Rolling Paper - LIT</h3>
+          <p>1 pack</p>
+          <div class="btn-price-outer">
+            <b>₹25</b>
+            <button>Add</button>
+          </div>
+        </div>
+      </div>
+      <div class="productItems">
+        <div class="productImg">
+          <img width="70%"
+            src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/2a6eb6af-8143-4195-a788-c350255a8e1e.png"
+            alt="" />
+          <p><img src="time.png" width="15" /> 8 min</p>
+        </div>
+        <div class="productContent">
+          <h3>
+            Ultimate Rolling Paper with Filter Tips & Crushing Tray (King
+            Size, Bleached) - Mozo
+          </h3>
+          <p>32 pcs</p>
+          <div class="btn-price-outer">
+            <b>₹80</b>
+            <button>Add</button>
+          </div>
+        </div>
+      </div>
+      <div class="productItems">
+        <div class="productImg">
+          <img width="70%"
+            src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/rc-upload-1770637399754-340.png"
+            alt="" />
+          <p><img src="time.png" width="15" /> 8 min</p>
+        </div>
+        <div class="productContent">
+          <h3>Perfect Rolling Paper (Pink) - Bongchie</h3>
+          <p>3 pack</p>
+          <div class="btn-price-outer">
+            <b>₹45</b>
+            <button>Add</button>
+          </div>
+        </div>
+      </div>
+      <div class="productItems">
+        <div class="productImg">
+          <img width="70%"
+            src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/a49df561-69d5-46bd-8474-ab472e81197b.png"
+            alt="" />
+          <p><img src="time.png" width="15" /> 8 min</p>
+        </div>
+        <div class="productContent">
+          <h3>Thins Pre Rolled Cones - LIT</h3>
+          <p>3 x 6 pcs</p>
+          <div class="btn-price-outer">
+            <b>₹55</b>
+            <button>Add</button>
+          </div>
+        </div>
+      </div>
+      <div class="productItems">
+        <div class="productImg">
+          <img width="70%"
+            src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/0745b9a9-750b-429d-8f52-ad4fbf3d2341.png"
+            alt="" />
+          <p><img src="time.png" width="15" /> 8 min</p>
+        </div>
+        <div class="productContent">
+          <h3>White Rolling Paper Cones - Stash Pro</h3>
+          <p>6 pcs</p>
+          <div class="btn-price-outer">
+            <b>₹90</b>
+            <button>Add</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-    <!-- Hookah -->
+  <!-- Snacks & Munchies -->
 
-    <section class="productSection">
-      <div class="headingRow">
-        <h2>Hookah</h2>
-        <a>see all</a>
-      </div>
-      <div class="productRow">
-        <div class="productItems">
-          <div class="productImg">
-            <img
-              width="70%"
-              src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/2a13f726-1e16-40ee-82de-50a35c0923f8.png"
-              alt=""
-            />
-            <p><img src="time.png" width="15" /> 8 min</p>
-          </div>
-          <div class="productContent">
-            <h3>Flat Coconut Hookah Coal Cubes by Stash Pro</h3>
-            <p>250 g</p>
-            <div class="btn-price-outer">
-              <b>₹180</b>
-              <button>Add</button>
-            </div>
-          </div>
+  <section class="productSection">
+    <div class="headingRow">
+      <h2>Snacks & Munchies</h2>
+      <a>see all</a>
+    </div>
+    <div class="productRow">
+      <div class="productItems">
+        <div class="productImg">
+          <img width="70%"
+            src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/e6154435-bbb6-45bb-963d-728dbef78b74.png"
+            alt="" />
+          <p><img src="time.png" width="15" /> 8 min</p>
         </div>
-        <div class="productItems">
-          <div class="productImg">
-            <img
-              width="70%"
-              src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/ac378177-2f17-4dd8-b885-965ef83c24dd.png"
-              alt=""
-            />
-            <p><img src="time.png" width="15" /> 8 min</p>
-          </div>
-          <div class="productContent">
-            <h3>Coconut Shell Hookah Coal by Cocoyaya</h3>
-            <p>250 g</p>
-            <div class="btn-price-outer">
-              <b>₹150</b>
-              <button>Add</button>
-            </div>
-          </div>
-        </div>
-        <div class="productItems">
-          <div class="productImg">
-            <img
-              width="70%"
-              src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/0b475c4e-7593-4a75-8fcd-ea5a1ddc0c03.png"
-              alt=""
-            />
-            <p><img src="time.png" width="15" /> 8 min</p>
-          </div>
-          <div class="productContent">
-            <h3>Premium Magic Coal By Stash Pro</h3>
-            <p>10 pcs</p>
-            <div class="btn-price-outer">
-              <b>₹90</b>
-              <button>Add</button>
-            </div>
-          </div>
-        </div>
-        <div class="productItems">
-          <div class="productImg">
-            <img
-              width="70%"
-              src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/c4ae0b90-a4d4-4e83-8ac2-d13b34aff09f.png"
-              alt=""
-            />
-            <p><img src="time.png" width="15" /> 8 min</p>
-          </div>
-          <div class="productContent">
-            <h3>Mouthpiece Hookah Pipe by Cocoyaya</h3>
-            <p>40 pcs</p>
-            <div class="btn-price-outer">
-              <b>₹100</b>
-              <button>Add</button>
-            </div>
-          </div>
-        </div>
-        <div class="productItems">
-          <div class="productImg">
-            <img
-              width="70%"
-              src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/33612b04-d41a-41e1-b2d3-b39d2ec4d764.png"
-              alt=""
-            />
-            <p><img src="time.png" width="15" /> 8 min</p>
-          </div>
-          <div class="productContent">
-            <h3>Hot Plate Heater Electric Coil Burner 500W by Cocoyaya</h3>
-            <p>1 pcs</p>
-            <div class="btn-price-outer">
-              <b>₹690</b>
-              <button>Add</button>
-            </div>
-          </div>
-        </div>
-        <div class="productItems">
-          <div class="productImg">
-            <img
-              width="70%"
-              src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/87e34db4-0d40-4aa5-9b7f-11a2e98c61c2.png"
-              alt=""
-            />
-            <p><img src="time.png" width="15" /> 8 min</p>
-          </div>
-          <div class="productContent">
-            <h3>Pre-Cut Hookah Foil by Cocoyaya</h3>
-            <p>25 pcs</p>
-            <div class="btn-price-outer">
-              <b>₹90</b>
-              <button>Add</button>
-            </div>
+        <div class="productContent">
+          <h3>Moi Soi White Rice Paper (22cm)</h3>
+          <p>100 g</p>
+          <div class="btn-price-outer">
+            <b>₹109</b>
+            <button>Add</button>
           </div>
         </div>
       </div>
-    </section>
+      <div class="productItems">
+        <div class="productImg">
+          <img width="70%"
+            src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/2a55bb8b-bf09-454b-9233-cc00404c6a5c.png"
+            alt="" />
+          <p><img src="time.png" width="15" /> 8 min</p>
+        </div>
+        <div class="productContent">
+          <h3>Beanly Choco Hazelnut Spread with Breadsticks</h3>
+          <p>52 g</p>
+          <div class="btn-price-outer">
+            <b>₹113</b>
+            <button>Add</button>
+          </div>
+        </div>
+      </div>
+      <div class="productItems">
+        <div class="productImg">
+          <img width="70%"
+            src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/3eae3870-eb2a-43eb-ad30-967d17f7d691.png"
+            alt="" />
+          <p><img src="time.png" width="15" /> 8 min</p>
+        </div>
+        <div class="productContent">
+          <h3>
+            Protein Chef Baked Coated Peanuts (Masala Roasted Healthy Snacks)
+          </h3>
+          <p>50 g</p>
+          <div class="btn-price-outer">
+            <b>₹90</b>
+            <button>Add</button>
+          </div>
+        </div>
+      </div>
+      <div class="productItems">
+        <div class="productImg">
+          <img width="70%"
+            src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/rc-upload-1771780767527-1900.png"
+            alt="" />
+          <p><img src="time.png" width="15" /> 8 min</p>
+        </div>
+        <div class="productContent">
+          <h3>Beanly Dark Chocolate Spread with Breadsticks</h3>
+          <p>52 g</p>
+          <div class="btn-price-outer">
+            <b>₹123</b>
+            <button>Add</button>
+          </div>
+        </div>
+      </div>
+      <div class="productItems">
+        <div class="productImg">
+          <img width="70%"
+            src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/rc-upload-1773048060308-1090.png"
+            alt="" />
+          <p><img src="time.png" width="15" /> 8 min</p>
+        </div>
+        <div class="productContent">
+          <h3>Kettle Studio Sweet Chilli With Lime & Basil Potato Chips</h3>
+          <p>60 g</p>
+          <div class="btn-price-outer">
+            <b>₹49</b>
+            <button>Add</button>
+          </div>
+        </div>
+      </div>
+      <div class="productItems">
+        <div class="productImg">
+          <img width="70%"
+            src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/rc-upload-1771214347138-2213.png"
+            alt="" />
+          <p><img src="time.png" width="15" /> 8 min</p>
+        </div>
+        <div class="productContent">
+          <h3>Protein Chef 10g Protein Roasted Soya Mixture Namkeen</h3>
+          <p>40 g</p>
+          <div class="btn-price-outer">
+            <b>₹90</b>
+            <button>Add</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-    <!-- Mouth fresheners -->
+  <!-- Hookah -->
 
-    <section class="productSection">
-      <div class="headingRow">
-        <h2>Mouth fresheners</h2>
-        <a>see all</a>
-      </div>
-      <div class="productRow">
-        <div class="productItems">
-          <div class="productImg">
-            <img
-              width="70%"
-              src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/de6cc2fb-de87-4112-a89e-cf7c263e2e3e.png"
-              alt=""
-            />
-            <p><img src="time.png" width="15" /> 8 min</p>
-          </div>
-          <div class="productContent">
-            <h3>GO DESi Popz Tangy Imli Lollipop Candy</h3>
-            <p>8 pcs</p>
-            <div class="btn-price-outer">
-              <b>₹50</b>
-              <button>Add</button>
-            </div>
-          </div>
+  <section class="productSection">
+    <div class="headingRow">
+      <h2>Hookah</h2>
+      <a>see all</a>
+    </div>
+    <div class="productRow">
+      <div class="productItems">
+        <div class="productImg">
+          <img width="70%"
+            src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/2a13f726-1e16-40ee-82de-50a35c0923f8.png"
+            alt="" />
+          <p><img src="time.png" width="15" /> 8 min</p>
         </div>
-        <div class="productItems">
-          <div class="productImg">
-            <img
-              width="70%"
-              src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/53ca4f43-b66c-4e1d-b105-9db9a4491478.png"
-              alt=""
-            />
-            <p><img src="time.png" width="15" /> 8 min</p>
-          </div>
-          <div class="productContent">
-            <h3>Chandan Saunf Elaichi Mouth Freshener</h3>
-            <p>100 g</p>
-            <div class="btn-price-outer">
-              <b>₹65</b>
-              <button>Add</button>
-            </div>
-          </div>
-        </div>
-        <div class="productItems">
-          <div class="productImg">
-            <img
-              width="70%"
-              src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/bbe6e824-7332-4f55-aaf0-2e13d4057c63.png"
-              alt=""
-            />
-            <p><img src="time.png" width="15" /> 8 min</p>
-          </div>
-          <div class="productContent">
-            <h3>Pass Pass Sweet Magic Mix Mouth Freshener</h3>
-            <p>115 g</p>
-            <div class="btn-price-outer">
-              <b>₹145</b>
-              <button>Add</button>
-            </div>
-          </div>
-        </div>
-        <div class="productItems">
-          <div class="productImg">
-            <img
-              width="70%"
-              src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/2591f099-95e3-4c57-8435-e2277bdb629e.png"
-              alt=""
-            />
-            <p><img src="time.png" width="15" /> 8 min</p>
-          </div>
-          <div class="productContent">
-            <h3>Chandan Mitha Amla Candy</h3>
-            <p>100 g</p>
-            <div class="btn-price-outer">
-              <b>₹100</b>
-              <button>Add</button>
-            </div>
-          </div>
-        </div>
-        <div class="productItems">
-          <div class="productImg">
-            <img
-              width="70%"
-              src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/f2e268ac-d551-40ce-a708-8f1848d9d858.png"
-              alt=""
-            />
-            <p><img src="time.png" width="15" /> 8 min</p>
-          </div>
-          <div class="productContent">
-            <h3>GO DESi Kaccha Aam Desi Popz Lollipop Candy</h3>
-            <p>8 pcs</p>
-            <div class="btn-price-outer">
-              <b>₹50</b>
-              <button>Add</button>
-            </div>
-          </div>
-        </div>
-        <div class="productItems">
-          <div class="productImg">
-            <img
-              width="70%"
-              src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/63151a37-7e8c-4a55-ba4d-aa6c6885784b.png"
-              alt=""
-            />
-            <p><img src="time.png" width="15" /> 8 min</p>
-          </div>
-          <div class="productContent">
-            <h3>Chandan Anardana Punch Anardana Goli</h3>
-            <p>170 g</p>
-            <div class="btn-price-outer">
-              <b>₹126</b>
-              <button>Add</button>
-            </div>
+        <div class="productContent">
+          <h3>Flat Coconut Hookah Coal Cubes by Stash Pro</h3>
+          <p>250 g</p>
+          <div class="btn-price-outer">
+            <b>₹180</b>
+            <button>Add</button>
           </div>
         </div>
       </div>
-    </section>
+      <div class="productItems">
+        <div class="productImg">
+          <img width="70%"
+            src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/ac378177-2f17-4dd8-b885-965ef83c24dd.png"
+            alt="" />
+          <p><img src="time.png" width="15" /> 8 min</p>
+        </div>
+        <div class="productContent">
+          <h3>Coconut Shell Hookah Coal by Cocoyaya</h3>
+          <p>250 g</p>
+          <div class="btn-price-outer">
+            <b>₹150</b>
+            <button>Add</button>
+          </div>
+        </div>
+      </div>
+      <div class="productItems">
+        <div class="productImg">
+          <img width="70%"
+            src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/0b475c4e-7593-4a75-8fcd-ea5a1ddc0c03.png"
+            alt="" />
+          <p><img src="time.png" width="15" /> 8 min</p>
+        </div>
+        <div class="productContent">
+          <h3>Premium Magic Coal By Stash Pro</h3>
+          <p>10 pcs</p>
+          <div class="btn-price-outer">
+            <b>₹90</b>
+            <button>Add</button>
+          </div>
+        </div>
+      </div>
+      <div class="productItems">
+        <div class="productImg">
+          <img width="70%"
+            src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/c4ae0b90-a4d4-4e83-8ac2-d13b34aff09f.png"
+            alt="" />
+          <p><img src="time.png" width="15" /> 8 min</p>
+        </div>
+        <div class="productContent">
+          <h3>Mouthpiece Hookah Pipe by Cocoyaya</h3>
+          <p>40 pcs</p>
+          <div class="btn-price-outer">
+            <b>₹100</b>
+            <button>Add</button>
+          </div>
+        </div>
+      </div>
+      <div class="productItems">
+        <div class="productImg">
+          <img width="70%"
+            src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/33612b04-d41a-41e1-b2d3-b39d2ec4d764.png"
+            alt="" />
+          <p><img src="time.png" width="15" /> 8 min</p>
+        </div>
+        <div class="productContent">
+          <h3>Hot Plate Heater Electric Coil Burner 500W by Cocoyaya</h3>
+          <p>1 pcs</p>
+          <div class="btn-price-outer">
+            <b>₹690</b>
+            <button>Add</button>
+          </div>
+        </div>
+      </div>
+      <div class="productItems">
+        <div class="productImg">
+          <img width="70%"
+            src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/87e34db4-0d40-4aa5-9b7f-11a2e98c61c2.png"
+            alt="" />
+          <p><img src="time.png" width="15" /> 8 min</p>
+        </div>
+        <div class="productContent">
+          <h3>Pre-Cut Hookah Foil by Cocoyaya</h3>
+          <p>25 pcs</p>
+          <div class="btn-price-outer">
+            <b>₹90</b>
+            <button>Add</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-    <!-- Cold Drinks & Juices -->
+  <!-- Mouth fresheners -->
 
-    <section class="productSection">
-      <div class="headingRow">
-        <h2>Cold Drinks & Juices</h2>
-        <a>see all</a>
-      </div>
-      <div class="productRow">
-        <div class="productItems">
-          <div class="productImg">
-            <img
-              width="70%"
-              src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/52e0560a-de7b-4d27-b57a-c6bcf22945ec.png"
-              alt=""
-            />
-            <p><img src="time.png" width="15" /> 8 min</p>
-          </div>
-          <div class="productContent">
-            <h3>Bisleri Packaged Water</h3>
-            <p>5 ltr</p>
-            <div class="btn-price-outer">
-              <b>₹100</b>
-              <button>Add</button>
-            </div>
-          </div>
+  <section class="productSection">
+    <div class="headingRow">
+      <h2>Mouth fresheners</h2>
+      <a>see all</a>
+    </div>
+    <div class="productRow">
+      <div class="productItems">
+        <div class="productImg">
+          <img width="70%"
+            src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/de6cc2fb-de87-4112-a89e-cf7c263e2e3e.png"
+            alt="" />
+          <p><img src="time.png" width="15" /> 8 min</p>
         </div>
-        <div class="productItems">
-          <div class="productImg">
-            <img
-              width="70%"
-              src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/f16164de-af2c-445f-b647-1c4bf29ab314.png"
-              alt=""
-            />
-            <p><img src="time.png" width="15" /> 8 min</p>
-          </div>
-          <div class="productContent">
-            <h3>Sanchi Plain Salted Buttermilk</h3>
-            <p>500 ml</p>
-            <div class="btn-price-outer">
-              <b>₹15</b>
-              <button>Add</button>
-            </div>
-          </div>
-        </div>
-        <div class="productItems">
-          <div class="productImg">
-            <img
-              width="70%"
-              src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/76a28c0d-0821-40a3-9e5f-8f073ddc5694.png"
-              alt=""
-            />
-            <p><img src="time.png" width="15" /> 8 min</p>
-          </div>
-          <div class="productContent">
-            <h3>Amul Masti Spiced Salted Buttermilk</h3>
-            <p>200 ml</p>
-            <div class="btn-price-outer">
-              <b>₹20</b>
-              <button>Add</button>
-            </div>
-          </div>
-        </div>
-        <div class="productItems">
-          <div class="productImg">
-            <img
-              width="70%"
-              src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/bd4d64b7-7c43-449a-ac11-4a3ddfad644d.png"
-              alt=""
-            />
-            <p><img src="time.png" width="15" /> 8 min</p>
-          </div>
-          <div class="productContent">
-            <h3>Maaza Mango Drink 600 ml</h3>
-            <p>600 ml</p>
-            <div class="btn-price-outer">
-              <b>₹45</b>
-              <button>Add</button>
-            </div>
-          </div>
-        </div>
-        <div class="productItems">
-          <div class="productImg">
-            <img
-              width="70%"
-              src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/rc-upload-1770356946958-165.png"
-              alt=""
-            />
-            <p><img src="time.png" width="15" /> 8 min</p>
-          </div>
-          <div class="productContent">
-            <h3>Coca-Cola Diet Coke Soft Drink</h3>
-            <p>300 ml</p>
-            <div class="btn-price-outer">
-              <b>₹49</b>
-              <button>Add</button>
-            </div>
-          </div>
-        </div>
-        <div class="productItems">
-          <div class="productImg">
-            <img
-              width="70%"
-              src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/2faf253a-7e5b-4d53-9774-350add8d50b5.png"
-              alt=""
-            />
-            <p><img src="time.png" width="15" /> 8 min</p>
-          </div>
-          <div class="productContent">
-            <h3>Bisleri Packaged Water (1 l)</h3>
-            <p>1 ltr</p>
-            <div class="btn-price-outer">
-              <b>₹20</b>
-              <button>Add</button>
-            </div>
+        <div class="productContent">
+          <h3>GO DESi Popz Tangy Imli Lollipop Candy</h3>
+          <p>8 pcs</p>
+          <div class="btn-price-outer">
+            <b>₹50</b>
+            <button>Add</button>
           </div>
         </div>
       </div>
-    </section>
+      <div class="productItems">
+        <div class="productImg">
+          <img width="70%"
+            src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/53ca4f43-b66c-4e1d-b105-9db9a4491478.png"
+            alt="" />
+          <p><img src="time.png" width="15" /> 8 min</p>
+        </div>
+        <div class="productContent">
+          <h3>Chandan Saunf Elaichi Mouth Freshener</h3>
+          <p>100 g</p>
+          <div class="btn-price-outer">
+            <b>₹65</b>
+            <button>Add</button>
+          </div>
+        </div>
+      </div>
+      <div class="productItems">
+        <div class="productImg">
+          <img width="70%"
+            src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/bbe6e824-7332-4f55-aaf0-2e13d4057c63.png"
+            alt="" />
+          <p><img src="time.png" width="15" /> 8 min</p>
+        </div>
+        <div class="productContent">
+          <h3>Pass Pass Sweet Magic Mix Mouth Freshener</h3>
+          <p>115 g</p>
+          <div class="btn-price-outer">
+            <b>₹145</b>
+            <button>Add</button>
+          </div>
+        </div>
+      </div>
+      <div class="productItems">
+        <div class="productImg">
+          <img width="70%"
+            src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/2591f099-95e3-4c57-8435-e2277bdb629e.png"
+            alt="" />
+          <p><img src="time.png" width="15" /> 8 min</p>
+        </div>
+        <div class="productContent">
+          <h3>Chandan Mitha Amla Candy</h3>
+          <p>100 g</p>
+          <div class="btn-price-outer">
+            <b>₹100</b>
+            <button>Add</button>
+          </div>
+        </div>
+      </div>
+      <div class="productItems">
+        <div class="productImg">
+          <img width="70%"
+            src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/f2e268ac-d551-40ce-a708-8f1848d9d858.png"
+            alt="" />
+          <p><img src="time.png" width="15" /> 8 min</p>
+        </div>
+        <div class="productContent">
+          <h3>GO DESi Kaccha Aam Desi Popz Lollipop Candy</h3>
+          <p>8 pcs</p>
+          <div class="btn-price-outer">
+            <b>₹50</b>
+            <button>Add</button>
+          </div>
+        </div>
+      </div>
+      <div class="productItems">
+        <div class="productImg">
+          <img width="70%"
+            src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/63151a37-7e8c-4a55-ba4d-aa6c6885784b.png"
+            alt="" />
+          <p><img src="time.png" width="15" /> 8 min</p>
+        </div>
+        <div class="productContent">
+          <h3>Chandan Anardana Punch Anardana Goli</h3>
+          <p>170 g</p>
+          <div class="btn-price-outer">
+            <b>₹126</b>
+            <button>Add</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-    <!-- Candies & Gums -->
+  <!-- Cold Drinks & Juices -->
 
-    <section class="productSection">
-      <div class="headingRow">
-        <h2>Candies & Gums</h2>
-        <a>see all</a>
-      </div>
-      <div class="productRow">
-        <div class="productItems">
-          <div class="productImg">
-            <img
-              width="70%"
-              src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/4f10d180-8987-4870-9c5a-04635e58005b.png"
-              alt=""
-            />
-            <p><img src="time.png" width="15" /> 8 min</p>
-          </div>
-          <div class="productContent">
-            <h3>Happydent Wave Sugarfree Mint Chewing Gum 18 Pcs</h3>
-            <p>28.9 g</p>
-            <div class="btn-price-outer">
-              <b>₹46</b>
-              <button>Add</button>
-            </div>
-          </div>
+  <section class="productSection">
+    <div class="headingRow">
+      <h2>Cold Drinks & Juices</h2>
+      <a>see all</a>
+    </div>
+    <div class="productRow">
+      <div class="productItems">
+        <div class="productImg">
+          <img width="70%"
+            src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/52e0560a-de7b-4d27-b57a-c6bcf22945ec.png"
+            alt="" />
+          <p><img src="time.png" width="15" /> 8 min</p>
         </div>
-        <div class="productItems">
-          <div class="productImg">
-            <img
-              width="70%"
-              src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/rc-upload-1773373870128-378.png"
-              alt=""
-            />
-            <p><img src="time.png" width="15" /> 8 min</p>
-          </div>
-          <div class="productContent">
-            <h3>Chupa Chups Sour Bites Mixed Fruit Sour Candy</h3>
-            <p>61.6 g</p>
-            <div class="btn-price-outer">
-              <b>₹34</b>
-              <button>Add</button>
-            </div>
-          </div>
-        </div>
-        <div class="productItems">
-          <div class="productImg">
-            <img
-              width="70%"
-              src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/rc-upload-1773373870128-338.png"
-              alt=""
-            />
-            <p><img src="time.png" width="15" /> 8 min</p>
-          </div>
-          <div class="productContent">
-            <h3>Alpenliebe Juzt Jelly - Strawberry Flavour Jelly Candy</h3>
-            <p>140 g</p>
-            <div class="btn-price-outer">
-              <b>₹53</b>
-              <button>Add</button>
-            </div>
-          </div>
-        </div>
-        <div class="productItems">
-          <div class="productImg">
-            <img
-              width="70%"
-              src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/c33c2077-2019-4e33-9b12-79a9bdb8597a.png"
-              alt=""
-            />
-            <p><img src="time.png" width="15" /> 8 min</p>
-          </div>
-          <div class="productContent">
-            <h3>Parle Kismi Assorted Toffee</h3>
-            <p>245.5 g</p>
-            <div class="btn-price-outer">
-              <b>₹45</b>
-              <button>Add</button>
-            </div>
-          </div>
-        </div>
-        <div class="productItems">
-          <div class="productImg">
-            <img
-              width="70%"
-              src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/50e316ae-2ac9-46ed-8967-89ada49b06fd.png"
-              alt=""
-            />
-            <p><img src="time.png" width="15" /> 8 min</p>
-          </div>
-          <div class="productContent">
-            <h3>Pulse Kachcha Aam / Mango Candy</h3>
-            <p>190 g</p>
-            <div class="btn-price-outer">
-              <b>₹59</b>
-              <button>Add</button>
-            </div>
-          </div>
-        </div>
-        <div class="productItems">
-          <div class="productImg">
-            <img
-              width="70%"
-              src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/6946d3a7-80f3-4a27-859d-65696c7af08b.png"
-              alt=""
-            />
-            <p><img src="time.png" width="15" /> 8 min</p>
-          </div>
-          <div class="productContent">
-            <h3>Chupa Chups Sour Belt Mixed Fruit Sour Candy</h3>
-            <p>60 g</p>
-            <div class="btn-price-outer">
-              <b>₹36</b>
-              <button>Add</button>
-            </div>
+        <div class="productContent">
+          <h3>Bisleri Packaged Water</h3>
+          <p>5 ltr</p>
+          <div class="btn-price-outer">
+            <b>₹100</b>
+            <button>Add</button>
           </div>
         </div>
       </div>
-    </section>
+      <div class="productItems">
+        <div class="productImg">
+          <img width="70%"
+            src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/f16164de-af2c-445f-b647-1c4bf29ab314.png"
+            alt="" />
+          <p><img src="time.png" width="15" /> 8 min</p>
+        </div>
+        <div class="productContent">
+          <h3>Sanchi Plain Salted Buttermilk</h3>
+          <p>500 ml</p>
+          <div class="btn-price-outer">
+            <b>₹15</b>
+            <button>Add</button>
+          </div>
+        </div>
+      </div>
+      <div class="productItems">
+        <div class="productImg">
+          <img width="70%"
+            src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/76a28c0d-0821-40a3-9e5f-8f073ddc5694.png"
+            alt="" />
+          <p><img src="time.png" width="15" /> 8 min</p>
+        </div>
+        <div class="productContent">
+          <h3>Amul Masti Spiced Salted Buttermilk</h3>
+          <p>200 ml</p>
+          <div class="btn-price-outer">
+            <b>₹20</b>
+            <button>Add</button>
+          </div>
+        </div>
+      </div>
+      <div class="productItems">
+        <div class="productImg">
+          <img width="70%"
+            src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/bd4d64b7-7c43-449a-ac11-4a3ddfad644d.png"
+            alt="" />
+          <p><img src="time.png" width="15" /> 8 min</p>
+        </div>
+        <div class="productContent">
+          <h3>Maaza Mango Drink 600 ml</h3>
+          <p>600 ml</p>
+          <div class="btn-price-outer">
+            <b>₹45</b>
+            <button>Add</button>
+          </div>
+        </div>
+      </div>
+      <div class="productItems">
+        <div class="productImg">
+          <img width="70%"
+            src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/rc-upload-1770356946958-165.png"
+            alt="" />
+          <p><img src="time.png" width="15" /> 8 min</p>
+        </div>
+        <div class="productContent">
+          <h3>Coca-Cola Diet Coke Soft Drink</h3>
+          <p>300 ml</p>
+          <div class="btn-price-outer">
+            <b>₹49</b>
+            <button>Add</button>
+          </div>
+        </div>
+      </div>
+      <div class="productItems">
+        <div class="productImg">
+          <img width="70%"
+            src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/2faf253a-7e5b-4d53-9774-350add8d50b5.png"
+            alt="" />
+          <p><img src="time.png" width="15" /> 8 min</p>
+        </div>
+        <div class="productContent">
+          <h3>Bisleri Packaged Water (1 l)</h3>
+          <p>1 ltr</p>
+          <div class="btn-price-outer">
+            <b>₹20</b>
+            <button>Add</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-    <!-- Footer Section -->
-    <footer>
-      <div class="footer-mid">
-        <div class="footer-mid-row1">
-          <div class="footer-mid-row1-left">
-            <h3>Useful Links</h3>
-            <div class="usefull-link">
-              <ul>
-                <li><a href="">Blog</a></li>
-                <li><a href="">Privacy</a></li>
-                <li><a href="">Terms</a></li>
-                <li><a href="">FAQs</a></li>
-                <li><a href="">Security</a></li>
-                <li><a href="">Contact</a></li>
-              </ul>
-              <ul>
-                <li><a href="">Partner</a></li>
-                <li><a href="">Franchise</a></li>
-                <li><a href="">Seller</a></li>
-                <li><a href="">Werehouse</a></li>
-                <li><a href="">Delliver</a></li>
-                <li><a href="">Resources</a></li>
-              </ul>
-              <ul>
-                <li><a href="">Recipes</a></li>
-                <li><a href="">Bistro</a></li>
-                <li><a href="">District</a></li>
-                <li><a href="">Blinkit Ambulance</a></li>
-              </ul>
-            </div>
-          </div>
-          <div class="footer-mid-row1-right">
-            <div class="CategoriesHeadingRow">
-              <h3>Categories</h3>
-              <a href="">see all</a>
-            </div>
-            <div class="usefull-link">
-              <ul>
-                <li><a href="">Vegetables & Fruits</a></li>
-                <li><a href="">Cold Drinks & Juices</a></li>
-                <li><a href="">Bakery & Biscuits</a></li>
-                <li><a href="">Dry Fruits, Masala & Oil</a></li>
-                <li><a href="">Paan Corner</a></li>
-                <li><a href="">Pharma & Wellness</a></li>
-                <li><a href="">Personal Care</a></li>
-                <li><a href="">Magazines</a></li>
-                <li><a href="">Electronics & Electricals</a></li>
-                <li><a href="">Toys & Games</a></li>
-                <li><a href="">Rakhi Gifts</a></li>
-              </ul>
-              <ul>
-                <li><a href="">Dairy & Breakfast</a></li>
-                <li><a href="">Instant & Frozen Food</a></li>
-                <li><a href="">Sweet Tooth</a></li>
-                <li><a href="">Sauces & Spreads</a></li>
-                <li><a href="">Organic & Premium</a></li>
-                <li><a href="">Cleaning Essentials</a></li>
-                <li><a href="">Pet Care</a></li>
-                <li><a href="">Kitchen & Dining</a></li>
-                <li><a href="">Stationery Needs</a></li>
-                <li><a href="">Print Store</a></li>
-              </ul>
-              <ul>
-                <li><a href="">Munchies</a></li>
-                <li><a href="">Tea, Coffee & Milk Drinks</a></li>
-                <li><a href="">Atta, Rice & Dal</a></li>
-                <li><a href="">Chicken, Meat & Fish</a></li>
-                <li><a href="">Baby Care</a></li>
-                <li><a href="">Home Furnishing & Decor</a></li>
-                <li><a href="">Beauty & Cosmetics</a></li>
-                <li><a href="">Fashion & Accessories</a></li>
-                <li><a href="">Books</a></li>
-                <li><a href="">E-Gift Cards</a></li>
-              </ul>
-            </div>
-          </div>
+  <!-- Candies & Gums -->
+
+  <section class="productSection">
+    <div class="headingRow">
+      <h2>Candies & Gums</h2>
+      <a>see all</a>
+    </div>
+    <div class="productRow">
+      <div class="productItems">
+        <div class="productImg">
+          <img width="70%"
+            src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/4f10d180-8987-4870-9c5a-04635e58005b.png"
+            alt="" />
+          <p><img src="time.png" width="15" /> 8 min</p>
         </div>
-        <div class="footer-mid-row2">
-          <p>© Blink Commerce Private Limited, 2016-2026</p>
-          <div class="app-icon">
-            <h5>Download App</h5>
-            <img
-              width="100px"
-              src="https://blinkit.com/d61019073b700ca49d22.png"
-              alt=""
-            />
-            <img
-              width="100px"
-              src="https://blinkit.com/8ed033800ea38f24c4f0.png"
-              alt=""
-            />
+        <div class="productContent">
+          <h3>Happydent Wave Sugarfree Mint Chewing Gum 18 Pcs</h3>
+          <p>28.9 g</p>
+          <div class="btn-price-outer">
+            <b>₹46</b>
+            <button>Add</button>
           </div>
-          <div class="socialIcon">
-            <i class="fa-brands fa-facebook-f"></i>
-            <i class="fa-brands fa-instagram"></i>
-            <i class="fa-brands fa-youtube"></i>
-            <i class="fa-brands fa-x-twitter"></i>
-          </div>
-        </div>
-        <div class="footer-mid-row3">
-          <p>
-            “Blinkit” is owned & managed by "Blink Commerce Private Limited" and
-            is not related, linked or interconnected in whatsoever manner or
-            nature, to “GROFFR.COM” which is a real estate services business
-            operated by “Redstone Consultancy Services Private Limited”.
-          </p>
         </div>
       </div>
-    </footer>
-  </body>
+      <div class="productItems">
+        <div class="productImg">
+          <img width="70%"
+            src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/rc-upload-1773373870128-378.png"
+            alt="" />
+          <p><img src="time.png" width="15" /> 8 min</p>
+        </div>
+        <div class="productContent">
+          <h3>Chupa Chups Sour Bites Mixed Fruit Sour Candy</h3>
+          <p>61.6 g</p>
+          <div class="btn-price-outer">
+            <b>₹34</b>
+            <button>Add</button>
+          </div>
+        </div>
+      </div>
+      <div class="productItems">
+        <div class="productImg">
+          <img width="70%"
+            src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/rc-upload-1773373870128-338.png"
+            alt="" />
+          <p><img src="time.png" width="15" /> 8 min</p>
+        </div>
+        <div class="productContent">
+          <h3>Alpenliebe Juzt Jelly - Strawberry Flavour Jelly Candy</h3>
+          <p>140 g</p>
+          <div class="btn-price-outer">
+            <b>₹53</b>
+            <button>Add</button>
+          </div>
+        </div>
+      </div>
+      <div class="productItems">
+        <div class="productImg">
+          <img width="70%"
+            src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/c33c2077-2019-4e33-9b12-79a9bdb8597a.png"
+            alt="" />
+          <p><img src="time.png" width="15" /> 8 min</p>
+        </div>
+        <div class="productContent">
+          <h3>Parle Kismi Assorted Toffee</h3>
+          <p>245.5 g</p>
+          <div class="btn-price-outer">
+            <b>₹45</b>
+            <button>Add</button>
+          </div>
+        </div>
+      </div>
+      <div class="productItems">
+        <div class="productImg">
+          <img width="70%"
+            src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/50e316ae-2ac9-46ed-8967-89ada49b06fd.png"
+            alt="" />
+          <p><img src="time.png" width="15" /> 8 min</p>
+        </div>
+        <div class="productContent">
+          <h3>Pulse Kachcha Aam / Mango Candy</h3>
+          <p>190 g</p>
+          <div class="btn-price-outer">
+            <b>₹59</b>
+            <button>Add</button>
+          </div>
+        </div>
+      </div>
+      <div class="productItems">
+        <div class="productImg">
+          <img width="70%"
+            src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/6946d3a7-80f3-4a27-859d-65696c7af08b.png"
+            alt="" />
+          <p><img src="time.png" width="15" /> 8 min</p>
+        </div>
+        <div class="productContent">
+          <h3>Chupa Chups Sour Belt Mixed Fruit Sour Candy</h3>
+          <p>60 g</p>
+          <div class="btn-price-outer">
+            <b>₹36</b>
+            <button>Add</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="footer-mid">
+      <div class="footer-mid-row1">
+        <div class="footer-mid-row1-left">
+          <h3>Useful Links</h3>
+          <div class="usefull-link">
+            <ul>
+              <li><a href="">Blog</a></li>
+              <li><a href="">Privacy</a></li>
+              <li><a href="">Terms</a></li>
+              <li><a href="">FAQs</a></li>
+              <li><a href="">Security</a></li>
+              <li><a href="">Contact</a></li>
+            </ul>
+            <ul>
+              <li><a href="">Partner</a></li>
+              <li><a href="">Franchise</a></li>
+              <li><a href="">Seller</a></li>
+              <li><a href="">Werehouse</a></li>
+              <li><a href="">Delliver</a></li>
+              <li><a href="">Resources</a></li>
+            </ul>
+            <ul>
+              <li><a href="">Recipes</a></li>
+              <li><a href="">Bistro</a></li>
+              <li><a href="">District</a></li>
+              <li><a href="">Blinkit Ambulance</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-mid-row1-right">
+          <div class="CategoriesHeadingRow">
+            <h3>Categories</h3>
+            <a href="">see all</a>
+          </div>
+          <div class="usefull-link">
+            <ul>
+              <li><a href="">Vegetables & Fruits</a></li>
+              <li><a href="">Cold Drinks & Juices</a></li>
+              <li><a href="">Bakery & Biscuits</a></li>
+              <li><a href="">Dry Fruits, Masala & Oil</a></li>
+              <li><a href="">Paan Corner</a></li>
+              <li><a href="">Pharma & Wellness</a></li>
+              <li><a href="">Personal Care</a></li>
+              <li><a href="">Magazines</a></li>
+              <li><a href="">Electronics & Electricals</a></li>
+              <li><a href="">Toys & Games</a></li>
+              <li><a href="">Rakhi Gifts</a></li>
+            </ul>
+            <ul>
+              <li><a href="">Dairy & Breakfast</a></li>
+              <li><a href="">Instant & Frozen Food</a></li>
+              <li><a href="">Sweet Tooth</a></li>
+              <li><a href="">Sauces & Spreads</a></li>
+              <li><a href="">Organic & Premium</a></li>
+              <li><a href="">Cleaning Essentials</a></li>
+              <li><a href="">Pet Care</a></li>
+              <li><a href="">Kitchen & Dining</a></li>
+              <li><a href="">Stationery Needs</a></li>
+              <li><a href="">Print Store</a></li>
+            </ul>
+            <ul>
+              <li><a href="">Munchies</a></li>
+              <li><a href="">Tea, Coffee & Milk Drinks</a></li>
+              <li><a href="">Atta, Rice & Dal</a></li>
+              <li><a href="">Chicken, Meat & Fish</a></li>
+              <li><a href="">Baby Care</a></li>
+              <li><a href="">Home Furnishing & Decor</a></li>
+              <li><a href="">Beauty & Cosmetics</a></li>
+              <li><a href="">Fashion & Accessories</a></li>
+              <li><a href="">Books</a></li>
+              <li><a href="">E-Gift Cards</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-mid-row2">
+        <p>© Blink Commerce Private Limited, 2016-2026</p>
+        <div class="app-icon">
+          <h5>Download App</h5>
+          <img width="100px" src="https://blinkit.com/d61019073b700ca49d22.png" alt="" />
+          <img width="100px" src="https://blinkit.com/8ed033800ea38f24c4f0.png" alt="" />
+        </div>
+        <div class="socialIcon">
+          <i class="fa-brands fa-facebook-f"></i>
+          <i class="fa-brands fa-instagram"></i>
+          <i class="fa-brands fa-youtube"></i>
+          <i class="fa-brands fa-x-twitter"></i>
+        </div>
+      </div>
+      <div class="footer-mid-row3">
+        <p>
+          “Blinkit” is owned & managed by "Blink Commerce Private Limited" and
+          is not related, linked or interconnected in whatsoever manner or
+          nature, to “GROFFR.COM” which is a real estate services business
+          operated by “Redstone Consultancy Services Private Limited”.
+        </p>
+      </div>
+    </div>
+  </footer>
+</body>
+<script src="blinkit.js"></script>
 </html>

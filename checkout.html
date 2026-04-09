@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Checkout</title>
+    <style>
+        /* RESET */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+/* BODY */
+body{
+    background: #f5f5f5;
+}
+
+/* HEADING */
+h2{
+    text-align: center;
+    margin: 20px 0;
+    font-size: 28px;
+}
+
+/* MAIN CONTAINER */
+div{
+    max-width: 800px;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* SECTION HEADINGS */
+h3{
+    margin: 15px 0 10px;
+    font-size: 18px;
+}
+
+/* INPUTS */
+input, textarea, select{
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+/* TEXTAREA HEIGHT */
+textarea{
+    height: 80px;
+    resize: none;
+}
+
+/* FOCUS EFFECT */
+input:focus, textarea:focus, select:focus{
+    outline: none;
+    border-color: #0c831f;
+}
+
+/* TOTAL */
+h3 span{
+    color: #0c831f;
+    font-weight: bold;
+}
+
+/* BUTTON */
+button{
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background: #0c831f;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* BUTTON HOVER */
+button:hover{
+    background: #0a6d1a;
+}
+
+/* ===================== */
+/* 📱 MOBILE */
+/* ===================== */
+
+@media (max-width: 600px){
+
+    div{
+        margin: 10px;
+        padding: 15px;
+    }
+
+    h2{
+        font-size: 22px;
+    }
+
+    h3{
+        font-size: 16px;
+    }
+}
+    </style>
+</head>
+
+<body>
+
+<h2 >Checkout</h2>
+
+<div class="checkoutContainer">
+    <!-- Address -->
+    <h3>📍 Delivery Address</h3>
+    <input type="text" id="name" placeholder="Full Name" /><br><br>
+    <input type="text" id="phone" placeholder="Phone Number" /><br><br>
+    <textarea id="address" placeholder="Full Address"></textarea>
+
+    <!-- Payment -->
+    <h3>💳 Payment Method</h3>
+    <select id="payment">
+        <option value="cod">Cash on Delivery</option>
+        <option value="upi">UPI</option>
+        <option value="card">Debit/Credit Card</option>
+    </select>
+
+    <!-- Total -->
+    <h3>Total: ₹<span id="total">0</span></h3>
+
+    <button onclick="placeOrder()">Place Order</button>
+
+</div>
+
+<script src="checkout.js"></script>
+</body>
+</html>

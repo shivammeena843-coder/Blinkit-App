@@ -20,6 +20,10 @@
     .headerAddress h3{
         font-size: 15px;
     }
+    .searchBox input{
+    padding: 8px;
+    font-size: 14px;
+}
     .searchBox button{
         padding: 10px;
     }
@@ -28,7 +32,7 @@
         width: 100%;
         margin-right: 0px;
         bottom: 0px;
-        justify-content: center;
+        justify-content: space-around;
         background: white;
     }
     .bannerSection{

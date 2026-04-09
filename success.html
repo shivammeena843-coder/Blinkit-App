@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Order Success</title>
+    <link rel="stylesheet" href="success.css">
+    <style>
+        body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f5f5f5;
+    font-family: sans-serif;
+}
+
+.successBox{
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    width: 400px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.successIcon{
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+.orderDetails{
+    text-align: left;
+    margin-top: 20px;
+}
+
+.orderDetails div{
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+.tracking{
+    margin-top: 20px;
+}
+
+.progressBar{
+    width: 100%;
+    height: 8px;
+    background: #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-top: 10px;
+}
+
+.progress{
+    height: 100%;
+    width: 0%;
+    background: #0c831f;
+    transition: 1s;
+}
+
+button{
+    margin-top: 20px;
+    padding: 10px;
+    width: 100%;
+    background: #0c831f;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+    </style>
+</head>
+
+<body>
+
+<div class="successBox">
+
+    <div class="successIcon">🎉</div>
+
+    <h1>Order Placed!</h1>
+    <p id="userName"></p>
+
+    <!-- ORDER DETAILS -->
+    <div class="orderDetails">
+        <h3>🧾 Order Summary</h3>
+        <div id="orderItems"></div>
+        <h4>Total: ₹<span id="totalPrice"></span></h4>
+    </div>
+
+    <!-- DELIVERY TRACK -->
+    <div class="tracking">
+        <h3>📦 Delivery Status</h3>
+        <p id="statusText">Order Confirmed ✅</p>
+        <div class="progressBar">
+            <div class="progress" id="progress"></div>
+        </div>
+    </div>
+
+    <button onclick="goHome()">Go to Home</button>
+
+</div>
+
+<script src="success.js"></script>
+</body>
+</html>

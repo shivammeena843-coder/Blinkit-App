@@ -63,6 +63,7 @@ header{
     background-color: transparent;
     border: none;
     font-size: 15px;
+    cursor: pointer;
 }
 .headerBtn button:last-child{
     background-color: rgb(12, 131, 31);
@@ -169,7 +170,7 @@ header{
 .btn-price-outer button{
     background-color: #f7fff9;
     padding: 5px 15px;
-    border: 1px solid#328839;
+    border: 1px solid #328839;
     border-radius: 5px;
 
 }
